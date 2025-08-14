@@ -1,11 +1,13 @@
 
 const express = require("express");
+const cookieParser = require("cookie-parser");
 
 // Create an instance of an Express application
 const app = express();
 
 // Configure the app to parse incoming JSON requests
 app.use(express.json());
+app.use(cookieParser());
 
 // Require all the routes here
 const authRouter = require("./routes/auth.routes");
